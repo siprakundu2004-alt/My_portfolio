@@ -11,7 +11,7 @@ It highlights my **skills, projects, resume, and contact information** in a simp
 - **Projects** section (includes a Calculator project + placeholders for more)  
 - **Resume** download option (PDF included)  
 - **Contact** details for easy communication  
-- Responsive and clean 
+- Responsive and clean UI
 
 ---
 
