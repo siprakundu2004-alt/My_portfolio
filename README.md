@@ -25,7 +25,4 @@ It highlights my **skills, projects, resume, and contact information** in a simp
 │ └── project2.png # Placeholder for another project
 
 
-🛠️ Technologies Used
-- HTML5
-- CSS
-- JavaScript
+
